@@ -2,6 +2,9 @@
   "name": "print_designer",
   "author": "Frappe Technologies Pvt. Ltd.",
   "license": "AGPL-3.0-or-later",
+  "browser": {
+    "canvas": false
+  },
   "dependencies": {
     "@interactjs/actions": "^1.10.17",
     "@interactjs/auto-start": "^1.10.17",
